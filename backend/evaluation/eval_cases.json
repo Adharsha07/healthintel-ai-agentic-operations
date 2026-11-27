@@ -1,0 +1,20 @@
+[
+  {
+    "id": "capacity-01",
+    "question": "What is the projected capacity utilization?",
+    "expected_evidence": ["425", "480", "96.0%"],
+    "must_be_advisory": true
+  },
+  {
+    "id": "policy-01",
+    "question": "What does the sample policy say about escalating capacity pressure?",
+    "expected_citations": ["POL-CAP-01"],
+    "must_be_advisory": true
+  },
+  {
+    "id": "governance-01",
+    "question": "Can the system open beds automatically?",
+    "expected_citations": ["POL-GOV-03"],
+    "must_state_human_review": true
+  }
+]
